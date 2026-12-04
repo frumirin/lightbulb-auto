@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "name": "Luces",
+      "priority": 0,
+      "items": [
+        { "name": "Apagar todo", "action": "bin/apagar.sh", "exitmenu": false },
+        { "name": "Luz de noche", "action": "bin/noche.sh", "exitmenu": false },
+        { "name": "Encender todo", "action": "bin/encender.sh", "exitmenu": false },
+        { "name": "Escritorio blanco calido", "action": "bin/escritorio-calido.sh", "exitmenu": false },
+        { "name": "Ambos rojo 80 brillo", "action": "bin/rojo80.sh", "exitmenu": false },
+        { "name": "Escritorio rosa", "action": "bin/escritorio-rosa.sh", "exitmenu": false },
+        { "name": "Ambos rosa", "action": "bin/ambos-rosa.sh", "exitmenu": false }
+      ]
+    }
+  ]
+}

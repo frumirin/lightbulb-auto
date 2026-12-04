@@ -1,0 +1,11 @@
+<extension>
+  <information>
+    <name>Luces</name>
+    <version>1.0</version>
+    <author>Fran</author>
+    <id>luces</id>
+  </information>
+  <menus>
+    <menu type="json">menu.json</menu>
+  </menus>
+</extension>

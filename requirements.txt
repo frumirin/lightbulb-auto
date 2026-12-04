@@ -1,0 +1,5 @@
+tinytuya
+fastapi
+uvicorn
+mss
+numpy

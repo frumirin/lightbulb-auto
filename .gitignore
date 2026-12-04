@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.vscode/
+
+# Archivos que genera `python -m tinytuya scan`: pueden tener IDs, IPs y claves
+snapshot.json
+devices.json
+tuyascan.json
+tinytuya.json
