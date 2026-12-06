@@ -1,0 +1,3 @@
+@echo off
+cd /d "%~dp0"
+python -m uvicorn api:app --host 0.0.0.0 --port 8010 >> luces-api.log 2>&1

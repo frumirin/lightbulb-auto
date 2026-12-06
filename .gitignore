@@ -1,5 +1,6 @@
 .env
 __pycache__/
+*.log
 .vscode/
 
 # Archivos que genera `python -m tinytuya scan`: pueden tener IDs, IPs y claves

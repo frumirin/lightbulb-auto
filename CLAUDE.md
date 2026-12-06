@@ -2,7 +2,7 @@
 
 Control local, sin la nube ni la app, de dos focos Ledvance SMART+ WiFi desde la compu, con una API en FastAPI, un menú para el Kindle (con jailbreak, vía KUAL) y un modo que sigue los colores de la pantalla.
 
-Es el proyecto de Fran para el video de AltScore (máximo 5 minutos, entrega el lunes 8 de diciembre de 2026). Les interesa algo personal, no corporativo. El hilo del video es: Ledvance bloquea la plataforma abierta de Tuya, así que hubo que sacar la clave local de cada foco, descubrir que hablan el protocolo 3.5 y controlarlos directo por la red local.
+Es el proyecto de Fran para el video de AltScore (máximo 5 minutos, entrega el lunes 7 de diciembre de 2026). Les interesa algo personal, no corporativo. El hilo del video es: Ledvance bloquea la plataforma abierta de Tuya, así que hubo que sacar la clave local de cada foco, descubrir que hablan el protocolo 3.5 y controlarlos directo por la red local.
 
 ## Hardware y red
 
