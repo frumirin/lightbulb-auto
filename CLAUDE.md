@@ -2,7 +2,7 @@
 
 Control local, sin la nube ni la app, de dos focos Ledvance SMART+ WiFi desde la compu, con una API en FastAPI, un menú para el Kindle (con jailbreak, vía KUAL) y un modo que sigue los colores de la pantalla.
 
-Es el proyecto de Fran para el video de AltScore (máximo 5 minutos, entrega el lunes 7 de diciembre de 2026). Les interesa algo personal, no corporativo. El hilo del video es: Ledvance bloquea la plataforma abierta de Tuya, así que hubo que sacar la clave local de cada foco, descubrir que hablan el protocolo 3.5 y controlarlos directo por la red local.
+Es un proyecto personal de Fran. La historia técnica: Ledvance bloquea la plataforma abierta de Tuya, así que hubo que sacar la clave local de cada foco, descubrir que hablan el protocolo 3.5 y controlarlos directo por la red local.
 
 ## Hardware y red
 
@@ -67,7 +67,6 @@ LOCAL_KEY_2=...
 - [ ] La API no tiene autenticación y escucha en toda la red local: agregar un token simple.
 - [ ] Botones de modo pantalla en la página web y en el menú del Kindle (hoy solo están en `/docs`).
 - [ ] Agregar los presets del diccionario `PRESETS` a `foco.py`.
-- [ ] Preparar y grabar el video para AltScore (máx. 5 min). Estructura sugerida: problema (30 s), cómo sacar las claves y el protocolo (1-2 min), demo con la API y el Kindle (1-2 min), modo pantalla (1 min). Tapar o difuminar las claves en pantalla.
 
 ## Cómo trabajar con Fran en este proyecto
 
